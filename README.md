@@ -25,7 +25,7 @@ engenharia_de_dados/
 └── README.md              # Documentação oficial do projeto
 ```
 <br>
-
+ 
 ### Etapas do Pipeline
 
 * Etapa 01 : Ingestão e Persistência Local (01_extracao_local/)
